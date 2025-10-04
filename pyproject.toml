@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "cobol-service"
+version = "0.1.0"
+description = "Django service for compiling and executing COBOL programs using GnuCOBOL"
+authors = ["Avery Howard <avery.d.howard@gmail.com>"]
+readme = "README.md"
+packages = [{include = "cobol_api"}, {include = "cobol_service"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+Django = "5.0.6"
+djangorestframework = "3.15.1"
+django-cors-headers = "4.3.1"
+python-decouple = "3.8"
+
+[tool.poetry.group.dev.dependencies]
+# Add development dependencies here as needed
+# pytest = "^7.0"
+# black = "^23.0"
+# flake8 = "^6.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+# Django management commands can be run via poetry run python manage.py
